@@ -1,0 +1,36 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  max-width: 76ch;
+  margin: 4rem auto;
+  padding: 0 1.25rem;
+  background: #faf9f6;
+  color: #222;
+  font: 16px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  overflow-wrap: break-word;
+}
+a { color: #184fba; text-underline-offset: .18em; }
+a:visited { color: #65429a; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.site-title { color: #222; font-size: 1.25rem; font-weight: bold; text-decoration: none; }
+header { margin-bottom: 3rem; }
+header p { margin: .65rem 0 0; }
+h1 { font-size: 1.35rem; line-height: 1.4; }
+h2 { font-size: 1.15rem; }
+h3, .section-title { font-size: 1rem; }
+.posts { padding: 0; list-style: none; }
+.posts li { display: flex; gap: 1.5rem; margin: .8rem 0; align-items: baseline; }
+time, .muted, .date { color: #626262; }
+.posts time { white-space: nowrap; font-size: .85rem; }
+footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid #d7d5d0; font-size: .85rem; }
+pre { overflow-x: auto; padding: 1rem; background: #efeee9; }
+code { font-family: inherit; font-size: .9em; }
+:not(pre) > code { background: #efeee9; padding: .1em .25em; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 2px solid #bbb; }
+img { max-width: 100%; height: auto; }
+@media (max-width: 480px) {
+  body { margin: 2rem auto; }
+  .posts li { display: block; margin-bottom: 1.25rem; }
+  .posts time { display: block; }
+}
