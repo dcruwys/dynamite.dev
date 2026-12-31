@@ -1,7 +1,7 @@
 title: dynamite.dev
 description: "Previously: space and ML models. Now finance."
-url: "https://dcruwys.github.io"
-baseurl: "/dynamite.dev"
+url: "https://dynamite.dev"
+baseurl: ""
 permalink: /posts/:title/
 markdown: kramdown
 plugins:
