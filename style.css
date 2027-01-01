@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
   background: #fff;
   color: #000;
 }
@@ -19,6 +19,7 @@ a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 2px solid #000; outline-offset: 5px; }
 header { margin-bottom: 3rem; }
 .site-title {
+  font-family: Georgia, "Times New Roman", serif;
   display: inline-block;
   font-size: clamp(2.7rem, 8vw, 4rem);
   font-weight: normal;
